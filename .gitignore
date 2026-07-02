@@ -55,3 +55,6 @@
 
 # Ignore mac stuff
 **/.DS_Store
+
+# Ignore evaluation plots
+plots/
