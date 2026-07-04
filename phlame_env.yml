@@ -16,7 +16,9 @@ dependencies:
   - pybind11=2.12.0 #to be able to use pybinds
   - ipdb=0.13.13 #for python debugging
   - conda-forge::sundials=6.7.0 # for solving ODEs
-  - conda-forge::scikits.odes=2.7.0 # for solving ODEs using python API
+  - pkg-config # needed to build scikits.odes from source
+  - cython # needed to build scikits.odes from source
   - pip:
+    - scikits.odes==2.7.0 # for solving ODEs using python API (installed via pip for arm64 support)
     - nose # To run the tests to see if scikits odes is working correctly
     - sympy #to load in and work with symbolic expressions
