@@ -3,7 +3,7 @@ channels:
   - conda-forge
   - defaults
 dependencies:
-  - python=3.11.7 #needed for pinnochio pybindings
+  - python>=3.10 # relaxed for Linux ARM64 compatibility with RoboStack
   - matplotlib # beautiful plots. See tutorial tools_matplotlib.ipynb
   - tqdm # progress bars
   - numpy=1.26.4 # Powerful n-dimensional arrays and numerical computing tools
